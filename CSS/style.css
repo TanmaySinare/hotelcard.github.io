@@ -1,0 +1,191 @@
+a {
+  color: #000;
+  position: relative;
+  text-decoration: none;
+}
+
+a::before {
+  background: hsl(45 100% 70%);
+  content: "";
+  inset: 0;
+  position: absolute;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s ease-in-out;
+  z-index: -1;
+
+}
+
+a:hover::before {
+  transform: scaleX(1);
+  transform-origin: left;
+
+}
+
+
+ a {
+                color: white !important;
+                height: 40px;
+                margin-left: 5px;
+                margin-right: 13px;
+                padding-bottom: 10px;
+                display: flex;
+                align-items: center;
+                text-decoration: none;
+            }
+
+
+.row {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(0 * var(--bs-gutter-y));
+    margin-right: calc(-.1 * var(--bs-gutter-x));
+    margin-left: calc(-.5 * var(--bs-gutter-x));
+}
+.img-fluid {
+    max-width: 100%; 
+    max-height: auto;
+    
+}
+.img-com {
+    max-width: 255px; 
+    max-height: auto;
+    
+}
+.mt-5 {
+    margin-top: 2rem!important;
+    text-align: -webkit-center;
+        display: math;
+}
+
+/*.btn-warning {
+    --bs-btn-color: #000;
+    --bs-btn-bg: #ffc107;
+    --bs-btn-border-color: #ffc107;
+    --bs-btn-hover-color:  #E7484F;
+    --bs-btn-hover-bg: #ffca2c;
+    --bs-btn-hover-border-color: #ffc720;
+    --bs-btn-focus-shadow-rgb: 217,164,6;
+    --bs-btn-active-color: #000;
+    --bs-btn-active-bg: #ffcd39;
+    --bs-btn-active-border-color: #ffc720;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #000;
+    --bs-btn-disabled-bg: #ffc107;
+    --bs-btn-disabled-border-color: #ffc107;
+}*/
+.button{color: #E7484F}
+.btn-warning{
+  background-color: #343A40;
+  border-radius: 4px;  
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 16px;
+  
+}
+.btn-warning :hover{
+   background-image: linear-gradient(90deg, #00C0FF 0%, #FFCF00 49%, #FC4F4F 80%, #00C0FF 100%);
+   animation:slidebg 5s linear infinite;
+}
+
+.btn-primary:hover{
+    background-color: green; !important;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-align: -webkit-center;
+    font-family: "luminari", fantasy;
+}
+
+.card-img-top:hover {
+  /* Start the shake animation and make the animation last for 0.5 seconds */
+  animation: shake 0.5s;
+
+  /* When the animation is finished, start again */
+  animation-iteration-count: infinite;
+}
+
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+/*
+.img-gallery{
+  width: 80%;
+  margin: 100px auto 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px 1fr));
+  grid-gap: 30px;
+}
+
+.img-gallery img{
+  width: 100%;
+  cursor:pointer;
+}*/
+
+.img-gallery img:hover{
+transform: scale(0.8) rotate(-3deg);
+border-radius: 20px;
+box-shadow: 0 32px 75px rgba(68, 77, 136, 0.2);
+}
+
+/* review page */
+
+
+.Reviews{
+  padding: 40px 250px;
+  color: #434343;
+  text-align: center;
+}
+
+.row{
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: right; !important;
+}
+
+.col{
+  flex: 33.33% !important;
+  max-width: 33.33% !important;
+  box-sizing: border-box !important;
+  padding: 30px !important;
+}
+
+.Review img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.name{
+  font-size: 20px;
+  text-transform: uppercase;
+  margin: 20px 0;
+}
+
+.stars{
+  color: #6ab04c;
+  margin-bottom: 20px;
+}
+
+.rev {
+    
+    color: #00ffe0;
+}
+
